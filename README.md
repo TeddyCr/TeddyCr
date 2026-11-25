@@ -33,16 +33,16 @@ I am a Software Developer at Collate building <a href="https://open-metadata.org
 
 #### ⚡️ Recent Activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#38539](https://github.com/open-metadata/OpenMetadata/pull/38539) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-2. 💪 Opened PR [#38539](https://github.com/open-metadata/OpenMetadata/pull/38539) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-3. 🗣 Commented on [#38523](https://github.com/open-metadata/OpenMetadata/pull/38523#issuecomment-7112865044) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-4. 🗣 Commented on [#38523](https://github.com/open-metadata/OpenMetadata/pull/38523#issuecomment-7112302105) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-5. ℹ️ Labeled PR [#38523](https://github.com/open-metadata/OpenMetadata/pull/38523) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-6. 💪 Opened PR [#38523](https://github.com/open-metadata/OpenMetadata/pull/38523) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-7. 🗣 Commented on [#38292](https://github.com/open-metadata/OpenMetadata/pull/38292#issuecomment-7105810014) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-8. 🔒 Closed issue [#37700](https://github.com/open-metadata/OpenMetadata/issues/37700) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-9. 💪 Opened PR [#38338](https://github.com/open-metadata/OpenMetadata/pull/38338) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-10. ℹ️ Labeled issue [#37700](https://github.com/open-metadata/OpenMetadata/issues/37700) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+1. 🎉 Merged PR [#19](https://github.com/TeddyCr/priceitt/pull/19) in [TeddyCr/priceitt](https://github.com/TeddyCr/priceitt)
+2. 💪 Opened PR [#19](https://github.com/TeddyCr/priceitt/pull/19) in [TeddyCr/priceitt](https://github.com/TeddyCr/priceitt)
+3. 🎉 Merged PR [#18](https://github.com/TeddyCr/priceitt/pull/18) in [TeddyCr/priceitt](https://github.com/TeddyCr/priceitt)
+4. 💪 Opened PR [#18](https://github.com/TeddyCr/priceitt/pull/18) in [TeddyCr/priceitt](https://github.com/TeddyCr/priceitt)
+5. 🔒 Closed issue [#38357](https://github.com/open-metadata/OpenMetadata/issues/38357) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+6. 🔒 Closed issue [#38163](https://github.com/open-metadata/OpenMetadata/issues/38163) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+7. 🎉 Merged PR [#38164](https://github.com/open-metadata/OpenMetadata/pull/38164) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+8. 🎉 Merged PR [#38632](https://github.com/open-metadata/OpenMetadata/pull/38632) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+9. 🔒 Closed issue [#38627](https://github.com/open-metadata/OpenMetadata/issues/38627) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+10. 🎉 Merged PR [#38629](https://github.com/open-metadata/OpenMetadata/pull/38629) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
 <!--END_SECTION:activity-->
 
 ---
