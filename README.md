@@ -33,16 +33,16 @@ I am a Software Developer at Collate building <a href="https://open-metadata.org
 
 #### ⚡️ Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#38885](https://github.com/open-metadata/OpenMetadata/pull/38885) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-2. 🔒 Closed issue [#39145](https://github.com/open-metadata/OpenMetadata/issues/39145) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-3. 🔒 Closed issue [#39038](https://github.com/open-metadata/OpenMetadata/issues/39038) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-4. 🔒 Closed issue [#39028](https://github.com/open-metadata/OpenMetadata/issues/39028) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-5. 🔒 Closed issue [#39037](https://github.com/open-metadata/OpenMetadata/issues/39037) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-6. 🔒 Closed issue [#39052](https://github.com/open-metadata/OpenMetadata/issues/39052) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-7. 🔒 Closed issue [#39042](https://github.com/open-metadata/OpenMetadata/issues/39042) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-8. 🔒 Closed issue [#39021](https://github.com/open-metadata/OpenMetadata/issues/39021) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-9. 🔒 Closed issue [#39051](https://github.com/open-metadata/OpenMetadata/issues/39051) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-10. 🔒 Closed issue [#39049](https://github.com/open-metadata/OpenMetadata/issues/39049) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+1. 🔒 Closed issue [#39046](https://github.com/open-metadata/OpenMetadata/issues/39046) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+2. 🎉 Merged PR [#38885](https://github.com/open-metadata/OpenMetadata/pull/38885) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+3. 🔒 Closed issue [#39145](https://github.com/open-metadata/OpenMetadata/issues/39145) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+4. 🔒 Closed issue [#39038](https://github.com/open-metadata/OpenMetadata/issues/39038) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+5. 🔒 Closed issue [#39028](https://github.com/open-metadata/OpenMetadata/issues/39028) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+6. 🔒 Closed issue [#39037](https://github.com/open-metadata/OpenMetadata/issues/39037) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+7. 🔒 Closed issue [#39052](https://github.com/open-metadata/OpenMetadata/issues/39052) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+8. 🔒 Closed issue [#39042](https://github.com/open-metadata/OpenMetadata/issues/39042) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+9. 🔒 Closed issue [#39021](https://github.com/open-metadata/OpenMetadata/issues/39021) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+10. 🔒 Closed issue [#39051](https://github.com/open-metadata/OpenMetadata/issues/39051) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
 <!--END_SECTION:activity-->
 
 ---
